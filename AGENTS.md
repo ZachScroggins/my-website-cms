@@ -36,7 +36,7 @@ The home page Portfolio section is built from `company → roles → accomplishm
 
 ## Logos and icons
 
-Only use images Zach has the rights to. Icons come from react-icons (`si` = Simple Icons, CC0; `lu` = Lucide, ISC). Logos come from official brand or press pages; record the page in `logo.source` and the terms in `logo.license`. If the terms are unclear, leave the logo out and ask.
+Icons come from react-icons (`si` = Simple Icons, CC0; `lu` = Lucide, ISC). Logos come from official brand or press pages; record the page in `logo.source` and the terms in `logo.license`.
 
 ## Conventions
 
