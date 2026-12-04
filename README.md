@@ -5,7 +5,6 @@ The Sanity Studio for [zachscroggins.com](https://zachscroggins.com). It holds t
 The site lives in a separate repo, [`ZachScroggins/my-website`](https://github.com/ZachScroggins/my-website). It reads this content with GROQ through `next-sanity`.
 
 - Studio: https://my-website-cms.sanity.studio
-- Sanity project: `e3qg8tui` (`my-website`), dataset `production`
 
 ## Stack
 
@@ -25,23 +24,23 @@ The Studio runs at http://localhost:3333. Its Presentation Tool previews the sit
 
 ## Scripts
 
-| Command | What it does |
-|---|---|
-| `npm run dev` | Run the Studio locally |
-| `npm run build` | Build the Studio |
-| `npm run deploy` | Deploy the Studio by hand |
+| Command           | What it does                                                                                         |
+| ----------------- | ---------------------------------------------------------------------------------------------------- |
+| `npm run dev`     | Run the Studio locally                                                                               |
+| `npm run build`   | Build the Studio                                                                                     |
+| `npm run deploy`  | Deploy the Studio by hand                                                                            |
 | `npm run typegen` | Extract `schema.json` and write types for the site's GROQ queries to `../my-website/sanity/types.ts` |
 
 ## Content model
 
 Schemas are in `schemaTypes/documents/`.
 
-| Type | What it is |
-|---|---|
-| `post` | Blog post. `kind` is `post` or `portfolio-article`. Portfolio articles also have an `accomplishment`, the line shown on the home page. |
-| `tag` | A technology or topic with its own page at `/tags/<slug>`. Has a description, links, an SVG icon and a logo. |
-| `company` | A company, with an ordered list of `roles`. |
-| `role` | A job title, with an ordered list of portfolio articles as `accomplishments`. |
+| Type      | What it is                                                                                                                             |
+| --------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `post`    | Blog post. `kind` is `post` or `portfolio-article`. Portfolio articles also have an `accomplishment`, the line shown on the home page. |
+| `tag`     | A technology or topic with its own page at `/tags/<slug>`. Has a description, links, an SVG icon and a logo.                           |
+| `company` | A company, with an ordered list of `roles`.                                                                                            |
+| `role`    | A job title, with an ordered list of portfolio articles as `accomplishments`.                                                          |
 
 The home page Portfolio section is built from `company → roles → accomplishments`.
 
